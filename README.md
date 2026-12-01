@@ -149,7 +149,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JashanSingla&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=00BFFF&icon_color=00BFFF&count_private=true&include_all_commits=true&rank_icon=percentile" />
       <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=JashanSingla&show_icons=true&hide_border=true&theme=default&title_color=0969da&icon_color=0969da&count_private=true&include_all_commits=true&rank_icon=percentile" />
-      <img alt="PJ's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=JashanSingla&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=percentile" width="49%" />
+      <img alt="Jashan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=JashanSingla&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=percentile" width="49%" />
     </picture>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=JashanSingla&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=00BFFF" />
@@ -166,7 +166,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=JashanSingla&theme=tokyonight&hide_border=true&background=0d1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF&sideLabels=ffffff&dates=8b949e" />
       <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=JashanSingla&theme=default&hide_border=true&ring=0969da&fire=0969da&currStreakLabel=0969da" />
-      <img alt="PJ's contribution streak" src="https://streak-stats.demolab.com?user=JashanSingla&hide_border=true" width="98%" />
+      <img alt="Jashan's contribution streak" src="https://streak-stats.demolab.com?user=JashanSingla&hide_border=true" width="98%" />
     </picture>
   </a>
 </p>
@@ -189,7 +189,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JashanSingla&theme=react-dark&bg_color=0d1117&color=00ffff&line=00BFFF&point=ffffff&area=true&hide_border=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=JashanSingla&theme=github-light&area=true&hide_border=true" />
-    <img alt="PJ's contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=JashanSingla&theme=github-light&area=true&hide_border=true" width="98%" />
+    <img alt="Jashan's contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=JashanSingla&theme=github-light&area=true&hide_border=true" width="98%" />
   </picture>
 </p>
 
